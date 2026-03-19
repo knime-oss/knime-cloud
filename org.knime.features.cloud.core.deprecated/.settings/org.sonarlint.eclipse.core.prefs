@@ -2,6 +2,6 @@ autoEnabled=true
 bindingSuggestionsDisabled=false
 eclipse.preferences.version=1
 idePrefixKey=
-projectKey=KNIME_knime-cloud
+projectKey=knime_knime-cloud
 serverId=SonarCloud
 sqPrefixKey=
