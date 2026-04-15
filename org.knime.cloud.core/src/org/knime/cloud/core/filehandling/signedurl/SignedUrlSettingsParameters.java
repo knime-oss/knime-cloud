@@ -47,7 +47,7 @@ package org.knime.cloud.core.filehandling.signedurl;
 
 import java.time.ZonedDateTime;
 
-import org.knime.core.webui.node.dialog.defaultdialog.setting.interval.TimeInterval;
+import org.knime.node.parameters.experimental.interval.TimeInterval;
 import org.knime.node.parameters.Widget;
 import org.knime.node.parameters.persistence.Persist;
 import org.knime.node.parameters.updates.Effect;
